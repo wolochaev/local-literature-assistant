@@ -1,4 +1,7 @@
 # Local Literature Assistant
+
+[![DOI](https://zenodo.org/badge/github/1488557296.svg)](https://doi.org/10.5281/zenodo.24980654)
+
 Vadim Volochaev, ORCID https://orcid.org/0000-0003-2982-9974
 
 *Repository: `local-literature-assistant` (Scientific Knowledge System)*
