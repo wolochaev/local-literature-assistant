@@ -1,0 +1,8 @@
+pypdf
+sentence-transformers
+chromadb
+rank_bm25
+keybert
+ollama
+pydantic
+pyyaml
