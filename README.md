@@ -279,6 +279,6 @@ A measurement is trusted only if its sample identity, numeric value, and unit ar
 
 ## License
 
-[MIT.] Do not commit copyrighted PDFs, `.env`, the manifest, or the index. The demo corpus must contain open-access papers only.
+MIT
 
 
