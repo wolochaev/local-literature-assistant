@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.bak
+.venv/
+.env
+metadata/manifest.sqlite
+exports/*.json
+exports/*.bib
+data/raw/
+data/derived/
+data/derived_backup/
+logs/
