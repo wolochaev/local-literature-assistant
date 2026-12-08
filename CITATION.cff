@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software, please cite it as below."
+title: "Local Literature Assistant"
+abstract: >-
+  A local, provenance-first retrieval and structured extraction assistant for
+  scientific literature, demonstrated on Pt and Pt-alloy ORR catalyst papers
+  for PEM fuel cells. Combines Zotero metadata, full-text PDFs, abstracts, and
+  personal Markdown notes with hybrid search (dense + BM25 + cross-encoder
+  reranking) and auditable, quote-verified data extraction running offline on CPU.
+authors:
+  - family-names: "Volochaev"
+    given-names: "Vadim"
+    affiliation: "Southern Federal University"
+    # orcid: "https://orcid.org/0000-0003-2982-9974"
+repository-code: "https://github.com/wolochaev/local-literature-assistant"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - rag
+  - zotero
+  - scientific-literature
+  - hybrid-search
+  - reranking
+  - chromadb
+  - bm25
+  - ollama
+  - sqlite
+  - provenance
+  - local-first
+  - materials-science
+  - python
