@@ -282,6 +282,6 @@ A measurement is trusted only if its sample identity, numeric value, and unit ar
 
 ## License
 
-MIT
+This project is licensed under the MIT License.
 
 
