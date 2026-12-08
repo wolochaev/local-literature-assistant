@@ -5,7 +5,7 @@ Vadim Volochaev, ORCID https://orcid.org/0000-0003-2982-9974
 
 A local, provenance-first research assistant for scientific literature, demonstrated on Pt and Pt-alloy ORR catalyst papers (PEM fuel cells). It turns a personal Zotero library, abstracts, and your own Markdown notes into a searchable evidence base and auditable structured data. It runs fully offline on a CPU-only machine.
 
-**Archive / DOI:** [Zenodo link] | **Code:** [https://github.com/<user>/local-literature-assistant]
+**Archive / DOI:** [Zenodo link] | **Code:** https://github.com/wolochaev/local-literature-assistant
 
 ## Why this project
 
